@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model files (these are typically large)
+*.th
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.h5
+*.weights
+
+# Data files (can be large)
+*.npy
+data/cifar-10-batches-py/data_batch_*
+data/cifar-10-batches-py/test_batch
+
+# Detection data (generated files)
+detection_data/
+
+# Heatmap images (generated outputs)
+heatmap_images/
+
+# Saved models
+save_backdoor/
+save_surrogate/
+save_trigger/
